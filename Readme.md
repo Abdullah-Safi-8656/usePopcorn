@@ -2,6 +2,10 @@
 
 A movie search and rating application built with React. Discover movies, explore their details, rate what you've watched, and keep track of your personal movie collection.
 
+The app is called **usePopcorn** because popcorn and movies go hand in hand! And the **"use"** comes from React's Hooks naming convention.
+
+**Because every great movie deserves popcorn!** 🎬
+
 ## ✨ Features
 
 - 🔍 Search movies by title.
